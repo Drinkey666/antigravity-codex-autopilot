@@ -1,0 +1,16 @@
+# Runner bridge files and local build output
+_codex_*.txt
+codex_live.log
+*.log
+.tmp/
+out/
+
+# OS and editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+.vs/
+*.user
+*.suo
